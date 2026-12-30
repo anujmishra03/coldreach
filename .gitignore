@@ -1,0 +1,38 @@
+# Secrets & runtime state
+.env
+.env.*
+!.env.example
+send_state.json
+send_log.csv
+send_report.md
+*.csv.bak
+
+# Archived personal run / original project snapshot (not platform data)
+.backup/
+legacy/
+Anuj_Mishra_Resume.pdf
+emails.csv
+emails_fresh.csv
+fresh_state.json
+outreach_report.md
+
+# Platform database & per-user private uploads
+data/
+
+# Python & test caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+*.db
+*.bak
+*.csv
+*.tsbuildinfo
+fc437d2a-*/
+.env
